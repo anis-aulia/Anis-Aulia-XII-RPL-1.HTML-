@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pemesanan - Anis Store</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #d0ebff, #a5d8ff);
+      color: #004085;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    .header-container {
+      text-align: center;
+      padding: 20px 0 0;
+    }
+
+    .logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .logo {
+      height: 80px;
+      margin-bottom: 10px;
+    }
+
+    .store-name {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #003566;
+      margin: 0;
+    }
+
+    .store-tagline {
+      color: #1c7ed6;
+      font-style: italic;
+      margin-top: 5px;
+      font-size: 0.9rem;
+    }
+
+    nav {
+      background-color: #74c0fc;
+      padding: 15px 0;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: center;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap;
+    }
+
+    .nav-item {
+      text-decoration: none;
+      color: #004085;
+      margin: 0 20px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      padding: 8px 15px;
+      border-radius: 8px;
+    }
+
+    .nav-item:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-3px);
+    }
+
+    h1 {
+      text-align: center;
+      color: #003566;
+      margin: 30px 0;
+      font-size: 2rem;
+    }
+
+    .form-container {
+      background-color: #ffffff;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 650px;
+      margin: 0 auto 40px;
+      box-shadow: 0 10px 25px rgba(0, 123, 255, 0.15);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #0056b3;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="email"],
+    input[type="tel"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #74c0fc;
+      border-radius: 8px;
+      background-color: #f0f9ff;
+      transition: all 0.3s ease;
+      font-size: 15px;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      border-color: #1c7ed6;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(28, 126, 214, 0.2);
+      background-color: #fff;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .submit-btn {
+      background-color: #1c7ed6;
+      color: white;
+      padding: 14px;
+      margin-top: 25px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      width: 100%;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #1864ab;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background-color: #74c0fc;
+      text-align: center;
+      padding: 20px;
+      color: #004085;
+    }
+
+    .footer-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .footer-content p {
+      margin: 5px 0;
+    }
+
+    .copyright {
+      font-weight: 600;
+      margin-bottom: 10px !important;
+    }
+
+    @media (max-width: 768px) {
+      .nav-container {
+        flex-wrap: wrap;
+      }
+
+      .nav-item {
+        margin: 5px 10px;
+      }
+
+      .form-container {
+        padding: 20px;
+        margin: 0 15px 30px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .logo {
+        height: 60px;
+      }
+
+      .store-name {
+        font-size: 1.5rem;
+      }
+
+      .store-tagline {
+        font-size: 0.8rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        margin: 20px 0;
+      }
+
+      .nav-item {
+        margin: 5px;
+        font-size: 0.9rem;
+        padding: 5px 10px;
+      }
+
+      input[type="text"],
+      input[type="number"],
+      input[type="email"],
+      input[type="tel"],
+      textarea,
+      select {
+        padding: 10px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header-container">
+    <div class="logo-container">
+      <img src="logohape.jpg" alt="Logo Anis Store" class="logo">
+      <h1 class="store-name">ANIS STORE</h1>
+      <p class="store-tagline">Toko Handphone Terpercaya Sejak 2020</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="nav-item">Beranda</a>
+      <a href="#" class="nav-item">Produk</a>
+      <a href="#" class="nav-item">Kategori</a>
+      <a href="#" class="nav-item">Tentang Kami</a>
+      <a href="#" class="nav-item">Kontak</a>
+    </div>
+  </nav>
+
+  <!-- Judul Form -->
+  <h1>FORMULIR PEMESANAN</h1>
+
+  <!-- Form -->
+  <div class="form-container">
+    <form action="#" method="POST">
+      <div class="form-group">
+        <label for="nama_pembeli">Nama Lengkap</label>
+        <input type="text" id="nama_pembeli" name="nama_pembeli" required>
+      </div>
+
+      <div class="form-group">
+        <label for="kategori_hp">Kategori Handphone</label>
+        <select id="kategori_hp" name="kategori_hp" required>
+          <option value="" disabled selected>Pilih Handphone</option>
+          <option value="iPhone 16 Pro Max">iPhone 16 Pro Max</option>
+          <option value="Samsung Galaxy S25 Ultra">Samsung Galaxy S25 Ultra</option>
+          <option value="Samsung Galaxy S10+">Samsung Galaxy S10+</option>
+          <option value="iPhone 16">iPhone 16</option>
+          <option value="Xiaomi 14 Pro">Xiaomi 14 Pro</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="jumlah_pesanan">Jumlah Pesanan</label>
+        <input type="number" id="jumlah_pesanan" name="jumlah_pesanan" min="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="no_telepon">Nomor Telepon/WhatsApp</label>
+        <input type="tel" id="no_telepon" name="no_telepon" required>
+      </div>
+
+      <div class="form-group">
+        <label for="alamat">Alamat Lengkap</label>
+        <textarea id="alamat" name="alamat" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Alamat Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <button type="submit" class="submit-btn">KIRIM PESANAN</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p class="copyright">© 2025 Anis Store. Hak Cipta Dilindungi.</p>
+      <p>Jl. Melati No. 45, Jakarta Selatan, DKI Jakarta</p>
+      <p>WhatsApp: 0812-3456-7890</p>
+      <p>Email: hello@anisstore.com | Instagram: @anisstore</p>
+    </div>
+  </footer>
+</body>
+</html>
